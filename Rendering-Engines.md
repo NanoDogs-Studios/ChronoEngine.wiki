@@ -1,0 +1,2 @@
+## What is a rendering engine?
+A rendering engine usually happens to be something like an “add-on” to the 3D software that helps compute the lighting and physical properties of the materials used in a more photorealistic way than the default renderer that comes with a given 3D software. Common rendering engines are Vray, Redshift, Fstorm, Lumion, Octane or Cycles (proprietary of Blender). [[1](https://arvisual.eu/dictionary/rendering-engine/#:~:text=Definition,with%20a%20given%203D%20software.)]
