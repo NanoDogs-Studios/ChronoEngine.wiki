@@ -19,3 +19,6 @@ To switch your current renderer:
 At the top of Chrono, select "File" then "Project Settings"
 Locate "Rendering Engine" and choose your desired
 renderer!
+
+
+![switchrenderers](https://github.com/NanoDogs-Studios/ChronoEngine/assets/65513977/e2caa1d0-be5d-4535-bcab-c6ff51d79d52)
