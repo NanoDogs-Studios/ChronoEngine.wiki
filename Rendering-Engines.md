@@ -7,6 +7,9 @@ Currently, we support:
 * DirectX 12
 * OpenGLES3
 
+
+***
+
 Although we do have some coming renderers:
 * Vulkan
 * Metal
