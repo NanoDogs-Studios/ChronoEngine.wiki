@@ -11,6 +11,7 @@ Although we do have some coming renderers:
 * Vulkan
 * Metal
 
+## Cool! But how do I switch the rendering Engine?
 To switch your current renderer:
 At the top of Chrono, select "File" then "Project Settings"
 Locate "Rendering Engine" and choose your desired
